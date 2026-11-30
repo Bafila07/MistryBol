@@ -5,7 +5,7 @@
 ## One-command quick start
 
 ```bash
-git clone <your-MistryBol-repository-url> mistrybol
+git clone https://github.com/Bafila07/MistryBol.git mistrybol
 cd mistrybol
 docker compose up --build
 ```
